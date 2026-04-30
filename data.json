@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Portfolio Website",
+    "description": "Full-stack portfolio using Node.js"
+  },
+  {
+    "id": 2,
+    "title": "IoT Accident Detection",
+    "description": "ESP32-based smart system"
+  }
+]

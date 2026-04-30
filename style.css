@@ -1,0 +1,172 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #e6f9f0, #ccf2e0);
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(to right, #065f46, #10b981);
+  color: white;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d1fae5;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background: linear-gradient(to right, #d1fae5, #ecfdf5);
+}
+
+.hero-left {
+  width: 60%;
+}
+
+.name {
+  color: #059669;
+}
+
+/* ICONS */
+.icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.icons i {
+  font-size: 20px;
+  background: white;
+  padding: 12px;
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.icons i:hover {
+  background: #10b981;
+  color: white;
+  transform: scale(1.15);
+}
+
+/* RIGHT CARD */
+.hero-right .card {
+  background: #f0fdf4;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ================= */
+/* BOXES (ADDED) */
+/* ================= */
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: #f0fdf4;
+  padding: 20px;
+  width: 25%;
+  border-radius: 12px;
+  transition: 0.3s;
+
+  border: 2px solid #10b981;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(16,185,129,0.6);
+}
+
+/* SKILLS */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tags span {
+  background: linear-gradient(to right, #059669, #34d399);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* CONTACT */
+.contact-form {
+  background: #ecfdf5;
+  padding: 30px;
+  margin: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+input, textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #065f46;
+  color: white;
+}
+
+/* DARK MODE */
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark header {
+  background: #000;
+}
+
+.dark .hero {
+  background: #1a1a1a;
+}
+
+.dark .box,
+.dark .card,
+.dark .contact-form {
+  background: #222;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .box {
+    width: 80%;
+  }
+}

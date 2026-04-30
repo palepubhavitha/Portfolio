@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bhavitha Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+  <h2>Bhavitha Portfolio</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="#contact">Contact</a>
+
+    <!-- DARK MODE BUTTON -->
+    <button onclick="toggleDarkMode()" class="dark-btn">🌙</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>Hi, I'm 👋</h1>
+    <h1 class="name">Bhavitha</h1>
+    <h3>Student | IoT & Web Developer</h3>
+
+    <p>Passionate about IoT, ML and Web Development.</p>
+
+    <div class="icons">
+      <a href="https://www.linkedin.com/in/p-bhavitha-97657432a" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://share.google/UThe7Lre92b73T3FJ" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="mailto:palepubhavitha1717@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="card">
+      <h3>Quick Info</h3>
+      <p><b>Name:</b> Bhavitha</p>
+      <p><b>Email:</b> palepubhavitha1717@gmail.com</p>
+      <p><b>Location:</b> India</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= -->
+<!-- NEW BOX SECTION ADDED -->
+<!-- ======================= -->
+
+<section class="cards">
+
+  <div class="box">
+    <h3>About Me</h3>
+    <p>
+      I am a B.Tech 2nd year student at G Narayanamma Institute of Technology.
+      I am passionate about IoT, Machine Learning, and Web Development.
+    </p>
+  </div>
+
+  <div class="box">
+    <h3>Skills</h3>
+    <div class="skill-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>IoT</span>
+      <span>ML</span>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Education</h3>
+    <p><b>B.Tech (2nd Year)</b></p>
+    <p>G Narayanamma Institute of Technology</p>
+    <p>2024 - 2028</p>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-form">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Bhavitha Portfolio</p>
+</footer>
+
+<script>
+
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+}
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const data = {
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    message: document.getElementById("message").value
+  };
+
+  fetch("http://localhost:5000/api/contact", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify(data)
+  })
+  .then(res => res.json())
+  .then(() => alert("Message sent ✅"));
+});
+
+</script>
+
+</body>
+</html>
